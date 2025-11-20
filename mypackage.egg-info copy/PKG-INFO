@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: mypackage
+Version: 0.1
+Summary: EDSA example python package
+Home-page: https://github.com/<username>/<package-name>
+Author: Mary Daudi
+Author-email: daudimary910@gmail.com
+License: MIT
+Requires-Dist: numpy
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
+
+# mypackage
+This library was created as an example of how to publish your own python package.
+
+# How to install
+...
